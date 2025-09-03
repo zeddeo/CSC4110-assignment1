@@ -1,4 +1,6 @@
 // Simple C++ program to display "Hello World" 
+//Author: Zara Obioha <hk3468@wayne.edu>
+
 // Header file for input output functions 
 #include<iostream>  
   
